@@ -1,0 +1,50 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: #1F2937;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    height: 15vh;
+
+    .btnAdote{
+        background-color: #f97415;
+        color: #ffffff;
+        padding: 1rem;
+        font-size: 1.25rem;
+        font-weight: 700;
+        border-radius: 10px;
+        border: none;
+        cursor: pointer;
+    }
+
+    article{
+        border: solid red;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        height: 50vh;
+
+        .infoPet{
+            border: solid green;
+
+            #nomeDoPet{
+                color: #f97415;
+                font-size: 3.75rem;                
+            }
+
+            #descricao{
+                font-size: 1.5rem;
+            }
+
+            #fotoGrande{
+                
+            }
+        }
+    }
+}
