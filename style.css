@@ -17,25 +17,56 @@ header .btnAdote {
   color: #ffffff;
   padding: 1rem;
   font-size: 1.25rem;
-  font-weight: 700;
   border-radius: 10px;
+  font-weight: 700;
   border: none;
   cursor: pointer;
 }
-header article {
-  border: solid red;
+
+.banner {
+  height: 80vh;
+}
+
+article {
   display: flex;
   justify-content: space-evenly;
-  align-items: center;
   height: 50vh;
 }
-header article .infoPet {
-  border: solid green;
+article .infoPet {
+  width: 35%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
 }
-header article .infoPet #nomeDoPet {
+article .infoPet #nomeDoPet {
   color: #f97415;
   font-size: 3.75rem;
 }
-header article .infoPet #descricao {
+article .infoPet #descricao {
   font-size: 1.5rem;
+}
+article #fotoGrande {
+  width: 40%;
+}
+
+.galeria {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+.pet {
+  width: 20%;
+  height: 25vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+}
+.pet .descricao, .pet .nome {
+  display: none;
+}
+
+.imgPet {
+  width: 50%;
+  height: 15vh;
 }/*# sourceMappingURL=style.css.map */
